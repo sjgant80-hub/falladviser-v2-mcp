@@ -1,0 +1,26 @@
+{
+  "name": "@ai-native-solutions/falladviser-v2-mcp",
+  "version": "1.0.0",
+  "description": "MCP (stdio) server for UK financial adviser calculations — tax, IHT, pension, portfolio. Wraps falladviser-v2-sdk.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "falladviser-v2-mcp": "bin/falladviser-v2-mcp.js"
+  },
+  "files": ["src", "bin", "README.md", "LICENSE"],
+  "keywords": ["mcp", "model-context-protocol", "uk-tax", "financial-adviser", "pension", "iht"],
+  "license": "MIT",
+  "author": "AI-Native Solutions",
+  "homepage": "https://github.com/sjgant80-hub/falladviser-v2-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sjgant80-hub/falladviser-v2-mcp.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node -e \"import('./src/sdk.js').then(m=>console.log('ok',m.totalTax({income:75000}).totalLiability))\""
+  }
+}
